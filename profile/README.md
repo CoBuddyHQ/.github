@@ -42,10 +42,10 @@ CoBuddy is a multi-application platform being developed to support customer disc
 
 ### 📦 Android Beta Releases
 
-| Android app | Beta release | APK asset |
+| Android app | Beta release | Direct APK download |
 |:--|:--|:--|
-| **Customer** | [v1.0.0 release notes](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/tag/v1.0.0) | [CoBuddy-Customer-Azure.apk](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.0/CoBuddy-Customer-Azure.apk) |
-| **Companion** | [v1.0.0 release notes](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/tag/v1.0.0) | [CoBuddy-Companion-Azure.apk](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.0/CoBuddy-Companion-Azure.apk) |
+| **Customer** | [v1.0.12 release notes](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/tag/v1.0.12) · [All releases](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases) | [CoBuddy-Customer-v1.0.12.apk](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.12/CoBuddy-Customer-v1.0.12.apk) |
+| **Companion** | [v1.0.15 release notes](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/tag/v1.0.15) · [All releases](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases) | [CoBuddy-Companion-v1.0.15.apk](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.15/CoBuddy-Companion-v1.0.15.apk) |
 
 > [!IMPORTANT]
 > These are **pre-release testing builds**, not a claim of production readiness. Android may require permission to install APKs from outside an app store. Only install builds from the official CoBuddyHQ repositories. In-place updates require the same Android application ID and signing key.
@@ -125,7 +125,7 @@ This is our ambition and guiding direction. We work toward it by prioritizing se
 Plan → Develop → Review → Test → Build → Beta Release → Feedback → Improve
 ```
 
-We are working toward a GitHub Actions-based Android release pipeline and an in-app update notification flow. Automated beta publishing and device-level updates must be validated before they are enabled for general distribution.
+GitHub Actions builds and publishes signed Android beta APKs on `main`, and [`GitHubUpdatePrompt`](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/blob/main/src/components/system/GitHubUpdatePrompt.tsx) notifies testers in-app when a newer pre-release APK is available (with user-confirmed installation). Automated beta publishing and device-level flows should still be validated before general public distribution.
 
 ## 🤝 Contributing & Security
 
