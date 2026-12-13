@@ -44,8 +44,8 @@ CoBuddy is a multi-application platform being developed to support customer disc
 
 | Android app | Beta release | Direct APK download |
 |:--|:--|:--|
-| **Customer** | [v1.0.12 release notes](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/tag/v1.0.12) · [All releases](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases) | [CoBuddy-Customer-v1.0.12.apk](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.12/CoBuddy-Customer-v1.0.12.apk) |
-| **Companion** | [v1.0.15 release notes](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/tag/v1.0.15) · [All releases](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases) | [CoBuddy-Companion-v1.0.15.apk](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.15/CoBuddy-Companion-v1.0.15.apk) |
+| **Customer** | [v1.0.21 release notes](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/tag/v1.0.21) · [All releases](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases) | [CoBuddy-Customer-v1.0.21.apk](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.21/CoBuddy-Customer-v1.0.21.apk) · [SHA-256](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.21/CoBuddy-Customer-v1.0.21.apk.sha256) |
+| **Companion** | [v1.0.49 release notes](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/tag/v1.0.49) · [All releases](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases) | [CoBuddy-Companion-v1.0.49.apk](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.49/CoBuddy-Companion-v1.0.49.apk) · [SHA-256](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.49/CoBuddy-Companion-v1.0.49.apk.sha256) |
 
 > [!IMPORTANT]
 > These are **pre-release testing builds**, not a claim of production readiness. Android may require permission to install APKs from outside an app store. Only install builds from the official CoBuddyHQ repositories. In-place updates require the same Android application ID and signing key.
