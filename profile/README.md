@@ -44,7 +44,7 @@ CoBuddy is a multi-application platform being developed to support customer disc
 
 | Android app | Beta release | Direct APK download |
 |:--|:--|:--|
-| **Customer** | [v1.0.35 release notes](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/tag/v1.0.35) · [All releases](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases) | [CoBuddy-Customer-v1.0.35.apk](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.35/CoBuddy-Customer-v1.0.35.apk) · [SHA-256](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.35/CoBuddy-Customer-v1.0.35.apk.sha256) |
+| **Customer** | [v1.0.37 release notes](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/tag/v1.0.37) · [All releases](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases) | [CoBuddy-Customer-v1.0.37.apk](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.37/CoBuddy-Customer-v1.0.37.apk) · [SHA-256](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.37/CoBuddy-Customer-v1.0.37.apk.sha256) |
 | **Companion** | [v1.0.83 release notes](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/tag/v1.0.83) · [All releases](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases) | [CoBuddy-Companion-v1.0.83.apk](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.83/CoBuddy-Companion-v1.0.83.apk) · [SHA-256](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.83/CoBuddy-Companion-v1.0.83.apk.sha256) |
 
 > [!IMPORTANT]
