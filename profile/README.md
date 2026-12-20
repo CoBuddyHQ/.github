@@ -47,7 +47,7 @@ Download the signed APK for your app below. Each release includes a SHA-256 chec
 | Android app | Latest published beta | Direct APK download |
 |:--|:--|:--|
 | **KoBuddy Customer** | [**All releases**](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases) · [v1.0.42 notes](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/tag/v1.0.42) | [CoBuddy-Customer-v1.0.42.apk](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.42/CoBuddy-Customer-v1.0.42.apk) · [SHA-256](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.42/CoBuddy-Customer-v1.0.42.apk.sha256) |
-| **KoBuddy Companion** | [**All releases**](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases) · [v1.0.90 notes](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/tag/v1.0.90) | [CoBuddy-Companion-v1.0.90.apk](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.90/CoBuddy-Companion-v1.0.90.apk) · [SHA-256](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.90/CoBuddy-Companion-v1.0.90.apk.sha256) |
+| **KoBuddy Companion** | [**All releases**](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases) · [v1.0.92 notes](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/tag/v1.0.92) | [CoBuddy-Companion-v1.0.92.apk](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.92/CoBuddy-Companion-v1.0.92.apk) · [SHA-256](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.92/CoBuddy-Companion-v1.0.92.apk.sha256) |
 
 > [!IMPORTANT]
 > To update an existing beta, install the newer APK for the same app. Customer (`com.cobuddycustomer`) and Companion (`com.cobuddycompanion`) keep their respective package IDs and signing keys.
@@ -93,7 +93,7 @@ Our projects use technologies across the mobile, web, backend, and infrastructur
 | **Backend** | Node.js, NestJS, REST APIs, Socket.IO |
 | **Data** | PostgreSQL (`BYTEA` media storage), Prisma ORM, Redis |
 | **Infrastructure** | Docker, GitHub Actions, Azure App Service |
-| **Integrations** | MSG91 OTP Widget, Cashfree Secure ID / DigiLocker, Razorpay, Cloudinary (optional) |
+| **Integrations** | MSG91 OTP Widget, Cashfree Secure ID (DigiLocker & Bank Account Sync V2), Razorpay, Cloudinary (optional) |
 
 <p>
   <img alt="React Native" src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />

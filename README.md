@@ -5,7 +5,7 @@ This repository contains the public GitHub organization profile for **[KoBuddy H
 The organization homepage is rendered from [`profile/README.md`](profile/README.md).
 
 - [KoBuddy Customer Android App (`v1.0.42`)](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/tag/v1.0.42)
-- [KoBuddy Companion Android App (`v1.0.90`)](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/tag/v1.0.90)
+- [KoBuddy Companion Android App (`v1.0.92`)](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/tag/v1.0.92)
 - [KoBuddy Admin Platform](https://github.com/CoBuddyHQ/CoBuddy-Admin)
 - [Customer Backend](https://github.com/CoBuddyHQ/CobuddyCustomerBackend) · [Companion Backend](https://github.com/CoBuddyHQ/CoBuddyCompanionBackend)
 
