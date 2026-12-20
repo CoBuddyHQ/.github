@@ -42,15 +42,15 @@
 
 ### 📦 Android Beta Releases
 
-Always grab the newest signed pre-release APK from the **All releases** link (new builds publish automatically on every push to `main`, including the **new KB app icons** and **`KoBuddy` app labels**):
+Download the signed APK for your app below. Each release includes a SHA-256 checksum.
 
 | Android app | Latest published beta | Direct APK download |
 |:--|:--|:--|
-| **KoBuddy Customer** | [**All releases (newest APK)**](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases) · [v1.0.41 notes](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/tag/v1.0.41) | [CoBuddy-Customer-v1.0.41.apk](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.41/CoBuddy-Customer-v1.0.41.apk) · [SHA-256](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.41/CoBuddy-Customer-v1.0.41.apk.sha256) |
-| **KoBuddy Companion** | [**All releases (newest APK)**](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases) · [v1.0.88 notes](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/tag/v1.0.88) | [CoBuddy-Companion-v1.0.88.apk](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.88/CoBuddy-Companion-v1.0.88.apk) · [SHA-256](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.88/CoBuddy-Companion-v1.0.88.apk.sha256) |
+| **KoBuddy Customer** | [**All releases**](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases) · [v1.0.42 notes](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/tag/v1.0.42) | [CoBuddy-Customer-v1.0.42.apk](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.42/CoBuddy-Customer-v1.0.42.apk) · [SHA-256](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.42/CoBuddy-Customer-v1.0.42.apk.sha256) |
+| **KoBuddy Companion** | [**All releases**](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases) · [v1.0.90 notes](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/tag/v1.0.90) | [CoBuddy-Companion-v1.0.90.apk](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.90/CoBuddy-Companion-v1.0.90.apk) · [SHA-256](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.90/CoBuddy-Companion-v1.0.90.apk.sha256) |
 
 > [!IMPORTANT]
-> **In-place updates & new KB icons:** Both Android apps keep their existing application IDs (`com.cobuddycustomer`, `com.cobuddycompanion`) and release signing keys so installing a newer APK updates in place — automatically updating both the **new KB launcher icon** and **`KoBuddy` app name**. Fresh builds triggered from `main` (Customer `0f5ce79`, Companion `b9e11b1`) appear at the top of each **All releases** page once GitHub Actions finishes building.
+> To update an existing beta, install the newer APK for the same app. Customer (`com.cobuddycustomer`) and Companion (`com.cobuddycompanion`) keep their respective package IDs and signing keys.
 >
 > These are **pre-release testing builds**. Android may ask permission to install APKs from outside an app store. Only install builds from official `CoBuddyHQ` repositories.
 
