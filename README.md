@@ -10,3 +10,5 @@ The organization homepage is rendered from [`profile/README.md`](profile/README.
 - [Customer Backend](https://github.com/CoBuddyHQ/CobuddyCustomerBackend) · [Companion Backend](https://github.com/CoBuddyHQ/CoBuddyCompanionBackend)
 
 For updates to the organization profile, edit `profile/README.md`.
+
+_Last synced: Dec 21, 2026 — Customer/Companion backends deployed (`fdf38c6`, `ce1cdba`); Companion MSG91 `invisibleVerified` server-verification fix pushed._
