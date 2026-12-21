@@ -42,12 +42,16 @@
 
 ### 📦 Android Beta Releases
 
-Download the signed APK for your app below. Each release includes a SHA-256 checksum.
+For a 64-bit ARM phone, choose **arm64-v8a**. Choose **x86_64** for an x86_64 emulator. Use **Universal** for 32-bit devices or if you are unsure. Install one APK per app.
 
-| Android app | Latest published beta | Direct APK download |
-|:--|:--|:--|
-| **KoBuddy Customer** | [**All releases**](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases) · [v1.0.44 notes](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/tag/v1.0.44) | [CoBuddy-Customer-v1.0.44.apk](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.44/CoBuddy-Customer-v1.0.44.apk) · [SHA-256](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.44/CoBuddy-Customer-v1.0.44.apk.sha256) |
-| **KoBuddy Companion** | [**All releases**](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases) · [v1.0.99 notes](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/tag/v1.0.99) | [CoBuddy-Companion-v1.0.99.apk](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.99/CoBuddy-Companion-v1.0.99.apk) · [SHA-256](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.99/CoBuddy-Companion-v1.0.99.apk.sha256) |
+| App and release | ARM64 phone | x86_64 emulator | Universal |
+|:--|:--|:--|:--|
+| **Customer** [v1.0.48](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/tag/v1.0.48) | [Download 44.73 MB](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.48/CoBuddy-Customer_v1.0.48-arm64-v8a.apk) · [SHA-256](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.48/CoBuddy-Customer_v1.0.48-arm64-v8a.apk.sha256) | [Download 49.23 MB](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.48/CoBuddy-Customer_v1.0.48-x86_64.apk) · [SHA-256](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.48/CoBuddy-Customer_v1.0.48-x86_64.apk.sha256) | [Download 130.83 MB](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.48/CoBuddy-Customer-v1.0.48.apk) · [SHA-256](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.48/CoBuddy-Customer-v1.0.48.apk.sha256) |
+| **Companion** [v1.0.101](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/tag/v1.0.101) | [Download 47.35 MB](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.101/CoBuddy-Companion_v1.0.101-arm64-v8a.apk) · [SHA-256](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.101/CoBuddy-Companion_v1.0.101-arm64-v8a.apk.sha256) | [Download 51.69 MB](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.101/CoBuddy-Companion_v1.0.101-x86_64.apk) · [SHA-256](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.101/CoBuddy-Companion_v1.0.101-x86_64.apk.sha256) | [Download 135.27 MB](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.101/CoBuddy-Companion-v1.0.101.apk) · [SHA-256](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.101/CoBuddy-Companion-v1.0.101.apk.sha256) |
+
+Each download has a matching SHA-256 checksum. The in-app updater selects the matching architecture starting with these releases. Earlier versions offer the universal APK.
+
+Companion applications open **Profile Under Review** after successful submission. Use **Check Review Status** to refresh the decision.
 
 > [!IMPORTANT]
 > To update an existing beta, install the newer APK for the same app. Customer (`com.cobuddycustomer`) and Companion (`com.cobuddycompanion`) keep their respective package IDs and signing keys.
