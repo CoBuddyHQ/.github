@@ -53,6 +53,8 @@ Each download has a matching SHA-256 checksum. The in-app updater selects the ma
 
 Companion applications open **Profile Under Review** after successful submission. Use **Check Review Status** to refresh the decision.
 
+_Dec 21, 2026 (Batch 3): Live Dark/Light theme across all screens, `FLAG_SECURE` screenshot blocking removed, Biometric App Lock loop/lifecycle fixes, consolidated Settings, and Calling background foreground service + Bluetooth/earpiece/WebRTC fixes pushed to `main` (next APKs building above `v1.0.48` / `v1.0.101`)._
+
 > [!IMPORTANT]
 > To update an existing beta, install the newer APK for the same app. Customer (`com.cobuddycustomer`) and Companion (`com.cobuddycompanion`) keep their respective package IDs and signing keys.
 >
