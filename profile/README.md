@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # KoBuddy HQ
 
@@ -46,14 +46,14 @@ For a 64-bit ARM phone, choose **arm64-v8a**. Choose **x86_64** for an x86_64 em
 
 | App and release | ARM64 phone | x86_64 emulator | Universal |
 |:--|:--|:--|:--|
-| **Customer** [v1.0.52](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/tag/v1.0.52) | [Download 44.72 MB](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.52/CoBuddy-Customer_v1.0.52-arm64-v8a.apk) · [SHA-256](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.52/CoBuddy-Customer_v1.0.52-arm64-v8a.apk.sha256) | [Download 49.23 MB](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.52/CoBuddy-Customer_v1.0.52-x86_64.apk) · [SHA-256](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.52/CoBuddy-Customer_v1.0.52-x86_64.apk.sha256) | [Download 130.83 MB](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.52/CoBuddy-Customer-v1.0.52.apk) · [SHA-256](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.52/CoBuddy-Customer-v1.0.52.apk.sha256) |
-| **Companion** [v1.0.106](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/tag/v1.0.106) | [Download 47.36 MB](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.106/CoBuddy-Companion_v1.0.106-arm64-v8a.apk) · [SHA-256](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.106/CoBuddy-Companion_v1.0.106-arm64-v8a.apk.sha256) | [Download 51.70 MB](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.106/CoBuddy-Companion_v1.0.106-x86_64.apk) · [SHA-256](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.106/CoBuddy-Companion_v1.0.106-x86_64.apk.sha256) | [Download 135.28 MB](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.106/CoBuddy-Companion-v1.0.106.apk) · [SHA-256](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.106/CoBuddy-Companion-v1.0.106.apk.sha256) |
+| **Customer** [v1.0.53](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/tag/v1.0.53) | [Download 45.29 MB](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.53/CoBuddy-Customer_v1.0.53-arm64-v8a.apk) · [SHA-256](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.53/CoBuddy-Customer_v1.0.53-arm64-v8a.apk.sha256) | [Download 49.80 MB](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.53/CoBuddy-Customer_v1.0.53-x86_64.apk) · [SHA-256](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.53/CoBuddy-Customer_v1.0.53-x86_64.apk.sha256) | [Download 131.40 MB](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.53/CoBuddy-Customer-v1.0.53.apk) · [SHA-256](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/download/v1.0.53/CoBuddy-Customer-v1.0.53.apk.sha256) |
+| **Companion** [v1.0.107](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/tag/v1.0.107) | [Download 47.42 MB](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.107/CoBuddy-Companion_v1.0.107-arm64-v8a.apk) · [SHA-256](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.107/CoBuddy-Companion_v1.0.107-arm64-v8a.apk.sha256) | [Download 51.76 MB](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.107/CoBuddy-Companion_v1.0.107-x86_64.apk) · [SHA-256](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.107/CoBuddy-Companion_v1.0.107-x86_64.apk.sha256) | [Download 135.34 MB](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.107/CoBuddy-Companion-v1.0.107.apk) · [SHA-256](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/download/v1.0.107/CoBuddy-Companion-v1.0.107.apk.sha256) |
 
 Each download has a matching SHA-256 checksum. The in-app updater selects the matching architecture starting with these releases. Earlier versions offer the universal APK.
 
 Companion applications open **Profile Under Review** after successful submission. Use **Check Review Status** to refresh the decision.
 
-_Dec 24, 2026 (Batch 5): Published **Customer [`v1.0.52`](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/tag/v1.0.52)** (`03aecd0`, run `51619659265`) and **Companion [`v1.0.106`](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/tag/v1.0.106)** (`cc28d57`, run `51619672184`), plus Azure backend deploys (`51620590339`, `51620858805`) — hardened Razorpay Test Mode checkout & bypass removal, Cashfree UPI VPA verification, isolated RazorpayX Bank/UPI payout lifecycle, and `axios@1.23.0`/`mysql2@3.27.0` audit fixes._
+_Dec 25, 2026 (Batch 6): Published **Customer [`v1.0.53`](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/tag/v1.0.53)** (`528cdfd`, run `51645620786`) and **Companion [`v1.0.107`](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/tag/v1.0.107)** (`8c4db3b`, run `51645487797`), plus Azure deploys — Customer BE `65905e5` (`51645392901`), Companion BE `558fb6c` (`51645418643`), Admin BE `7b364bd` (`51645844493`) — shipping booking-only CoBuddy Credits & explicit refund methods, Google Maps demo proxy & booking-scoped live location, front-camera-only guided liveness, authoritative session extension lifecycle, 3-mode Light/Dark/System theme, Companion read-only Identity Verification (KYC) Status, consolidated `App Lock & PIN`, 4-level Text Size + High Contrast, and Hindi/English i18n._
 
 > [!IMPORTANT]
 > To update an existing beta, install the newer APK for the same app. Customer (`com.cobuddycustomer`) and Companion (`com.cobuddycompanion`) keep their respective package IDs and signing keys.
@@ -156,3 +156,20 @@ GitHub Actions builds and publishes signed Android beta APKs on `main`, and [`Gi
 <sub>Hosted under CoBuddyHQ · Built with a focus on responsible engineering and continuous improvement.</sub>
 
 </div>
+
+---
+
+<!-- google-maps-local-note -->
+
+_Released Dec 25, 2026 in Customer [`v1.0.53`](https://github.com/CoBuddyHQ/CobuddyCustomerIntegration/releases/tag/v1.0.53) / Companion [`v1.0.107`](https://github.com/CoBuddyHQ/CoBuddyCompanion-Integration/releases/tag/v1.0.107) and Azure backend deploys `51645392901` / `51645418643` / `51645844493`._
+
+### Authoritative Session Extension Lifecycle & Cross-App Timer Sync
+
+- **Root Cause Fixed (Released Dec 25, 2026)**: Removed direct unverified `extendSession` bypasses and immediate local timer increments on both mobile apps. Fixed Customer `sessionClock.ts` double-counting `extensionMinutes` when `endsAt` is present.
+- **Approval + Payment-Gated Flow**: Customer requests quote (`POST /sessions/:id/extensions/quote`) → creates `PENDING` extension (`POST /sessions/:id/extensions`, timer unchanged) → Companion receives real-time `session:extension_requested` modal/notification with **Accept / Decline** + expiry countdown → Customer pays via verified **Razorpay Checkout** (`EXT:<extId>`) or isolated **CoBuddy Credits** bucket → Only upon verified settlement does one authoritative server `endsAt` timestamp update and broadcast (`session:updated` + `serverTime`) to Customer, Companion, and Admin (`EXTENDED` with updated `endTime`, `durationMins`, and amounts).
+- **Clock-Skew Sync & Recovery**: Both apps compute remaining time from `endsAt` + `serverTime` offset, recover open requests on `AppState` resume/reconnect/polling, and auto-expire open requests when a session ends or cancels.
+
+### Global 3-Mode Theme & Companion Identity Status
+
+- **Appearance (Light / Dark / System Default)**: Both Customer and Companion apps now persist a 3-mode theme preference (`light`, `dark`, `system`) across restarts and account sessions, reacting immediately to OS theme changes via `Appearance.addChangeListener`. Replaced hardcoded dark-only colors in `GitHubUpdatePrompt`, `LiveBookingMapCard` (plus dark/light CartoDB tiles), and Companion `ActiveSessionScreen`. Added optional `CoBuddySystemUi` Android system-bar sync (takes effect on rebuilt APKs).
+- **Companion Identity & KYC Status Screen**: `Profile > More > Identity Verification (KYC)` now opens a read-only `IdentityVerificationStatusScreen` backed by `kycSummary` in `GET /companion/kyc/status` — showing separate statuses for Aadhaar/Govt ID, Selfie/Liveness, PAN, Bank payout, and UPI payout, masked details only, sandbox/demo badge, rejection reason + resubmit, remaining steps, and retry on network errors (never auto-restarts KYC when verified).
